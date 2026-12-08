@@ -1,0 +1,20 @@
+{
+  "name": "the_council",
+  "package": "the-council",
+  "version": "1.0.0",
+  "title": "مكتبة the_council للغة APL",
+  "description": "مكتبة runner للغة APL. كلمات عربية للغة APL تلف حزمة runner.",
+  "entry": "the_council_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "the-council"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "the_council"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-the_council"
+}
